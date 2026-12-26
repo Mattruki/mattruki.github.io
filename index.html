@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vesper Bay: open-world crime game for Android and Windows</title>
+<meta name="description" content="The official site of Vesper Bay, an open-world crime game with a filmed story, a whole coast to drive and over 30 cars. Free on Google Play, on itch.io for Windows.">
+<link rel="canonical" href="https://mattruki.github.io/">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<meta name="theme-color" content="#0c1216">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vesper Bay">
+<meta property="og:title" content="Vesper Bay: open-world crime game">
+<meta property="og:description" content="Drive, skate, rob and run from the cops. Free on Google Play, on itch.io for Windows.">
+<meta property="og:url" content="https://mattruki.github.io/">
+<meta property="og:image" content="https://mattruki.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="jost.ttf" as="font" type="font/ttf" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://mattruki.github.io/#site","name":"Vesper Bay","url":"https://mattruki.github.io/"},
+{"@type":["VideoGame","MobileApplication"],"name":"Vesper Bay","url":"https://mattruki.github.io/",
+"description":"Open-world crime game with a filmed story, a whole coast to drive and over 30 cars.",
+"image":"https://mattruki.github.io/img/share.jpg","genre":["Open world","Action","Driving"],
+"gamePlatform":["Android","Windows"],"operatingSystem":"Android, Windows","applicationCategory":"GameApplication",
+"contentRating":"PEGI 16","author":{"@type":"Organization","name":"MattDev Interactive"},
+"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://play.google.com/store/apps/details?id=com.vesperbay.mattdev"},
+"sameAs":["https://play.google.com/store/apps/details?id=com.vesperbay.mattdev","https://mattruki.itch.io/vesper-bay","https://www.youtube.com/@vesperbaygame","https://www.instagram.com/vesperbaygame","https://www.tiktok.com/@vesperbaygame"]}]}
+</script>
+<style>
+@font-face{font-family:Jost;src:url(jost.ttf) format("truetype");font-weight:100 900;font-display:swap}
+:root{--bg:#0c1216;--ink:#f3ede4;--dim:#a9b1b2;--sun:#f0b184;--line:#25323a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.125rem/1.6 Jost,system-ui,sans-serif}
+img{display:block;width:100%;height:auto}
+a{color:var(--sun)}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+header{position:relative;min-height:min(92svh,860px);display:flex;align-items:flex-end;isolation:isolate}
+header picture{position:absolute;inset:0;z-index:-1}
+header picture img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+header picture::after{content:"";position:absolute;inset:0 0 -2px;background:linear-gradient(to top,var(--bg) 5%,rgb(12 18 22/.72) 34%,rgb(12 18 22/.08) 72%)}
+header .wrap{padding-block:7rem 4.5rem}
+h1{margin:0 0 1.5rem;width:min(620px,100%)}
+.lead{max-width:34ch;margin:0 0 2rem;font-size:clamp(1.3rem,2.6vw,1.75rem);line-height:1.35}
+.buy{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{display:block;min-width:15rem;padding:.85rem 1.4rem;border:1px solid var(--sun);border-radius:4px;color:var(--ink);text-decoration:none;line-height:1.25}
+.btn b{display:block;font-weight:600;font-size:1.2rem}
+.btn span{font-size:.98rem}
+.btn.main{background:var(--sun);color:#1b1410}
+.btn:hover{filter:brightness(1.1)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.soon{margin:1.1rem 0 0;color:var(--dim)}
+section{padding-block:clamp(3rem,7vw,5.5rem)}
+h2{margin:0 0 1rem;font-weight:600;font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.15;text-wrap:balance}
+p{margin:0 0 1rem;max-width:62ch}
+.row{display:grid;gap:1.6rem 3.5rem;align-items:center}
+.row img{border-radius:4px}
+.row+.row{margin-top:clamp(3rem,7vw,5.5rem)}
+@media (min-width:860px){.row{grid-template-columns:7fr 5fr}.row.r>:first-child{order:2}.row.r{grid-template-columns:5fr 7fr}}
+.pics{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.pics img{border-radius:4px;aspect-ratio:16/9;object-fit:cover}
+dl{margin:0;border-top:1px solid var(--line)}
+dl div{display:grid;gap:.2rem 2rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+@media (min-width:700px){dl div{grid-template-columns:18rem 1fr}}
+dt{font-weight:600}
+dd{margin:0;color:var(--dim);max-width:62ch}
+footer{padding-block:2.5rem 3.5rem;border-top:1px solid var(--line);color:var(--dim);font-size:1rem}
+footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-bottom:1.2rem}
+</style>
+</head>
+<body>
+<header>
+  <picture><source media="(max-width:700px)" srcset="img/coast_s.jpg"><img src="img/coast.jpg" width="2400" height="1350" alt="The skyline of Vesper Bay at sunset" fetchpriority="high"></picture>
+  <div class="wrap">
+    <h1><img src="img/logo.png" width="1400" height="123" alt="Vesper Bay"></h1>
+    <p class="lead">An open-world crime game. Drive, skate, rob and run from the cops, on your phone or your PC.</p>
+    <div class="buy">
+      <a class="btn main" href="https://play.google.com/store/apps/details?id=com.vesperbay.mattdev"><b>Google Play</b><span>Free for Android</span></a>
+      <a class="btn" href="https://mattruki.itch.io/vesper-bay"><b>itch.io</b><span>$4.99 for Windows, everything unlocked</span></a>
+    </div>
+    <p class="soon">Coming soon to Steam and the App Store.</p>
+  </div>
+</header>
+<main>
+  <section class="wrap">
+    <div class="row">
+      <img src="img/film.jpg" width="1600" height="683" loading="lazy" alt="Max in a cutscene, talking about the money he owes">
+      <div><h2>Two people, one debt</h2>
+      <p>Max wakes up in a chair with a nosebleed, unpaid bills and eleven missed calls. Vanessa has a plan.</p>
+      <p>You play both of them. Every cutscene is filmed in the game, with voices, and leads straight into the action.</p></div>
+    </div>
+    <div class="row r">
+      <img src="img/wet.jpg" width="1600" height="900" loading="lazy" alt="A red sports car on a street that is still wet from the rain">
+      <div><h2>Over 30 cars, and they break</h2>
+      <p>From pickups to hypercars, each with a cockpit you can drive from. They dent, limp and die.</p>
+      <p>There are bikes, boats, planes, helicopters, a train, and a skateboard with flips, grinds and manuals.</p></div>
+    </div>
+    <div class="row">
+      <img src="img/snow.jpg" width="1600" height="900" loading="lazy" alt="A car at the start of the Frost Ring race on the snowy mountain">
+      <div><h2>A whole coast</h2>
+      <p>Downtown, a casino town, a desert, an island and a snowy mountain with a ski lift. Rain leaves puddles until the sun dries the streets.</p>
+      <p>Witnesses call the police. At one star, officers try to arrest you. Run, and they stop asking.</p></div>
+    </div>
+  </section>
+  <section class="wrap" style="padding-top:0">
+    <h2>In the game</h2>
+    <div class="pics">
+      <img src="img/rain.jpg" width="1600" height="900" loading="lazy" alt="Downtown at night in the rain">
+      <img src="img/cockpit.jpg" width="1600" height="900" loading="lazy" alt="Driving a sports car in first person">
+      <img src="img/day.jpg" width="1600" height="900" loading="lazy" alt="A yellow sports car on a sunny crossing">
+      <img src="img/villa.jpg" width="1600" height="900" loading="lazy" alt="A villa with a pool above the bay">
+      <img src="img/night.jpg" width="1600" height="900" loading="lazy" alt="Driving through downtown at night on a phone">
+      <img src="img/phone.jpg" width="1600" height="900" loading="lazy" alt="The Android version with touch controls">
+    </div>
+  </section>
+  <section class="wrap" style="padding-top:0">
+    <h2>Good to know</h2>
+    <dl>
+      <div><dt>What does it cost?</dt><dd>It's free on Android. Sandbox Mode, looks and an ad-free option can be bought, and looks never change how you play. The Windows version costs $4.99 once.</dd></div>
+      <div><dt>Are there ads?</dt><dd>No pop-ups. On Android a video only plays when you ask for a reward. The Windows version has no ads.</dd></div>
+      <div><dt>Which phones can run it?</dt><dd>Android 7 or newer. Graphics go from Very Low to Ultra, and a performance test suggests settings for your phone.</dd></div>
+      <div><dt>Can I use a controller?</dt><dd>Yes: Xbox, PlayStation and Nintendo controllers. On phones you can also move and resize every touch button.</dd></div>
+      <div><dt>Which languages?</dt><dd>Menus and subtitles in 11 languages, with English voices.</dd></div>
+      <div><dt>Is it finished?</dt><dd>It's a beta that keeps growing. It's rated 16+ for violence, blood and strong language.</dd></div>
+    </dl>
+  </section>
+</main>
+<footer><div class="wrap">
+  <nav aria-label="Links">
+    <a href="https://www.youtube.com/@vesperbaygame">YouTube</a>
+    <a href="https://www.instagram.com/vesperbaygame">Instagram</a>
+    <a href="https://www.tiktok.com/@vesperbaygame">TikTok</a>
+    <a href="https://sites.google.com/view/vesperbayprivacypolicy">Privacy policy</a>
+  </nav>
+  <p>&copy; 2026 MattDev Interactive</p>
+</div></footer>
+</body>
+</html>

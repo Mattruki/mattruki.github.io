@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mattruki.github.io/sitemap.xml
