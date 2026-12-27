@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vesper Bay: open-world crime game for Android and Windows</title>
-<meta name="description" content="The official site of Vesper Bay, an open-world crime game with a filmed story, a whole coast to drive and over 30 cars. Free on Google Play, on itch.io for Windows.">
+<title>Vesper Bay: open-world crime game for Android, Windows and Linux</title>
+<meta name="description" content="The official site of Vesper Bay, an open-world crime game with a filmed story, a whole coast to drive and over 30 cars. Free on Google Play, on itch.io for Windows and Linux.">
 <link rel="canonical" href="https://mattruki.github.io/">
 <link rel="icon" type="image/png" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vesper Bay">
 <meta property="og:title" content="Vesper Bay: open-world crime game">
-<meta property="og:description" content="Drive, skate, rob and run from the cops. Free on Google Play, on itch.io for Windows.">
+<meta property="og:description" content="Drive, skate, rob and run from the cops. Free on Google Play, on itch.io for Windows and Linux.">
 <meta property="og:url" content="https://mattruki.github.io/">
 <meta property="og:image" content="https://mattruki.github.io/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +23,7 @@
 {"@type":["VideoGame","MobileApplication"],"name":"Vesper Bay","url":"https://mattruki.github.io/",
 "description":"Open-world crime game with a filmed story, a whole coast to drive and over 30 cars.",
 "image":"https://mattruki.github.io/img/share.jpg","genre":["Open world","Action","Driving"],
-"gamePlatform":["Android","Windows"],"operatingSystem":"Android, Windows","applicationCategory":"GameApplication",
+"gamePlatform":["Android","Windows","Linux"],"operatingSystem":"Android, Windows, Linux","applicationCategory":"GameApplication",
 "contentRating":"PEGI 16","author":{"@type":"Organization","name":"MattDev Interactive"},
 "offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://play.google.com/store/apps/details?id=com.vesperbay.mattdev"},
 "sameAs":["https://play.google.com/store/apps/details?id=com.vesperbay.mattdev","https://mattruki.itch.io/vesper-bay","https://www.youtube.com/@vesperbaygame","https://www.instagram.com/vesperbaygame","https://www.tiktok.com/@vesperbaygame"]}]}
@@ -40,7 +40,7 @@ a{color:var(--sun)}
 .wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
 header{position:relative;min-height:min(92svh,860px);display:flex;align-items:flex-end;isolation:isolate}
 header picture{position:absolute;inset:0;z-index:-1}
-header picture img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+header picture img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 header picture::after{content:"";position:absolute;inset:0 0 -2px;background:linear-gradient(to top,var(--bg) 5%,rgb(12 18 22/.72) 34%,rgb(12 18 22/.08) 72%)}
 header .wrap{padding-block:7rem 4.5rem}
 h1{margin:0 0 1.5rem;width:min(620px,100%)}
@@ -73,15 +73,15 @@ footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-bottom:1.2rem}
 </head>
 <body>
 <header>
-  <picture><source media="(max-width:700px)" srcset="img/coast_s.jpg"><img src="img/coast.jpg" width="2400" height="1350" alt="The skyline of Vesper Bay at sunset" fetchpriority="high"></picture>
+  <picture><source media="(max-width:700px)" srcset="img/hero_s.jpg"><img src="img/hero.jpg" width="2400" height="1172" alt="Max and Vanessa downtown at dusk, police cars chasing a red sports car behind them" fetchpriority="high"></picture>
   <div class="wrap">
     <h1><img src="img/logo.png" width="1400" height="123" alt="Vesper Bay"></h1>
     <p class="lead">An open-world crime game. Drive, skate, rob and run from the cops, on your phone or your PC.</p>
     <div class="buy">
       <a class="btn main" href="https://play.google.com/store/apps/details?id=com.vesperbay.mattdev"><b>Google Play</b><span>Free for Android</span></a>
-      <a class="btn" href="https://mattruki.itch.io/vesper-bay"><b>itch.io</b><span>$4.99 for Windows, everything unlocked</span></a>
+      <a class="btn" href="https://mattruki.itch.io/vesper-bay"><b>itch.io</b><span>$4.99 for Windows and Linux, everything unlocked</span></a>
     </div>
-    <p class="soon">Coming soon to Steam and the App Store.</p>
+    <p class="soon">Planned: Steam and the App Store.</p>
   </div>
 </header>
 <main>
@@ -110,7 +110,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-bottom:1.2rem}
     <div class="pics">
       <img src="img/rain.jpg" width="1600" height="900" loading="lazy" alt="Downtown at night in the rain">
       <img src="img/cockpit.jpg" width="1600" height="900" loading="lazy" alt="Driving a sports car in first person">
-      <img src="img/day.jpg" width="1600" height="900" loading="lazy" alt="A yellow sports car on a sunny crossing">
+      <img src="img/chase.jpg" width="1600" height="900" loading="lazy" alt="Two police cars chasing a red sports car at dusk">
       <img src="img/villa.jpg" width="1600" height="900" loading="lazy" alt="A villa with a pool above the bay">
       <img src="img/night.jpg" width="1600" height="900" loading="lazy" alt="Driving through downtown at night on a phone">
       <img src="img/phone.jpg" width="1600" height="900" loading="lazy" alt="The Android version with touch controls">
@@ -119,8 +119,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-bottom:1.2rem}
   <section class="wrap" style="padding-top:0">
     <h2>Good to know</h2>
     <dl>
-      <div><dt>What does it cost?</dt><dd>It's free on Android. Sandbox Mode, looks and an ad-free option can be bought, and looks never change how you play. The Windows version costs $4.99 once.</dd></div>
-      <div><dt>Are there ads?</dt><dd>No pop-ups. On Android a video only plays when you ask for a reward. The Windows version has no ads.</dd></div>
+      <div><dt>What does it cost?</dt><dd>It's free on Android. Sandbox Mode, looks and an ad-free option can be bought, and looks never change how you play. The version for Windows and Linux costs $4.99 once.</dd></div>
+      <div><dt>Are there ads?</dt><dd>No pop-ups. On Android a video only plays when you ask for a reward. The Windows and Linux version has no ads.</dd></div>
       <div><dt>Which phones can run it?</dt><dd>Android 7 or newer. Graphics go from Very Low to Ultra, and a performance test suggests settings for your phone.</dd></div>
       <div><dt>Can I use a controller?</dt><dd>Yes: Xbox, PlayStation and Nintendo controllers. On phones you can also move and resize every touch button.</dd></div>
       <div><dt>Which languages?</dt><dd>Menus and subtitles in 11 languages, with English voices.</dd></div>
